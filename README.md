@@ -1,3 +1,7 @@
+# Calamity Archives
+Now that Calamity has ceased development, I went ahead and forked both pre and post brainstorm releases for the sake of archival. I have no intentions of editing either of these so consider them backups available for forking in case the main repository ever goes down. Original Readme is preserved below.
+
+
 # Calamity Mod
 [![Discord](https://img.shields.io/discord/225030931008847874)](https://discord.gg/calamity)
 - [Official site](https://calamitymod.com/)
